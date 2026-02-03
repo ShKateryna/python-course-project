@@ -1,1 +1,6 @@
 # python-course-project
+Stack Overflow Developer Survey Analysis (Data Analytics Course)
+Tools: Python (Pandas)
+Description: Performed data analysis of the Stack Overflow Developer Survey using the Pandas library. The project focused on exploring a large real-world dataset, cleaning and validating data quality, and applying statistical and aggregation techniques to analyse developer trends. The analysis supported data-driven insights and clear presentation of results in a structured tabular format.
+Tasks: Loaded and explored large datasets using Pandas. Calculated measures of central tendency (mean, median, mode). Assessed data completeness and handled missing values. Filtered data using numerical, textual, and categorical criteria. Grouped data and computed aggregated metrics. Calculated percentages and percentiles for distribution analysis. Used set operations for data intersection and filtering. Sorted data and selected top records based on specific criteria. Applied multiple filtering conditions for advanced analysis
+Results: Analysed key trends from the Stack Overflow Developer Survey. Produced clean, structured analytical tables. Delivered clear insights into developer demographics and responses. 
